@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/Anshkumar11035/leetcode/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/Anshkumar11035/leetcode/tree/master/0217-contains-duplicate) |
 | [1406-stone-game-iii](https://github.com/Anshkumar11035/leetcode/tree/master/1406-stone-game-iii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anshkumar11035/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Anshkumar11035/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Anshkumar11035/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Math
@@ -43,12 +44,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/Anshkumar11035/leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Anshkumar11035/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Anshkumar11035/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anshkumar11035/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anshkumar11035/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Anshkumar11035/leetcode/tree/master/0027-remove-element) |
 | [0151-reverse-words-in-a-string](https://github.com/Anshkumar11035/leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anshkumar11035/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Greedy
 |  |
 | ------- |
